@@ -178,6 +178,28 @@ Independent model/quant verification, DGX Spark and local-inference deployment
 engineering, and performance tuning, done the way this repo is done. DM
 [@Blackwellboy on X](https://x.com/BlackwellBoy).
 
+## Support this work
+
+Support funds hardware time, longer soaks, and more models characterized, with
+the results published the same way as everything above.
+
+- **GitHub Sponsors:** <https://github.com/sponsors/Blackwellboy>
+- **Buy Me a Coffee:** coming soon
+- **Crypto:**
+
+BTC:
+```
+[wallet removed]
+```
+ETH:
+```
+[wallet removed]
+```
+SOL:
+```
+[wallet removed]
+```
+
 ## License
 
 MIT for everything in this repository (see `LICENSE`). Model weights are **not
